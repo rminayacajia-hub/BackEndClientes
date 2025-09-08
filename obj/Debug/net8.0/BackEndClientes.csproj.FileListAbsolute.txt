@@ -240,3 +240,4 @@ C:\Users\hc_18\OneDrive - UNIANDES\ApliacionesWeb\Deberes\Semana5\BackEndCliente
 C:\Users\hc_18\OneDrive - UNIANDES\ApliacionesWeb\Deberes\Semana5\BackEndClientes\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
 C:\Users\hc_18\OneDrive - UNIANDES\ApliacionesWeb\Deberes\Semana5\BackEndClientes\obj\Debug\net8.0\BackEndClientes.RazorAssemblyInfo.cache
 C:\Users\hc_18\OneDrive - UNIANDES\ApliacionesWeb\Deberes\Semana5\BackEndClientes\obj\Debug\net8.0\BackEndClientes.RazorAssemblyInfo.cs
+C:\Users\hc_18\OneDrive - UNIANDES\ApliacionesWeb\Deberes\Semana5\BackEndClientes\obj\Debug\net8.0\BackEndClientes.sourcelink.json

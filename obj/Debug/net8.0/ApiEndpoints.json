@@ -156,6 +156,38 @@
   },
   {
     "ContainingType": "BackEndClientes.Controllers.UsuariosController",
+    "Method": "Login",
+    "RelativePath": "api/Usuarios",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "pwd",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "BackEndClientes.Model.UsuariosModel",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "login"
+  },
+  {
+    "ContainingType": "BackEndClientes.Controllers.UsuariosController",
     "Method": "GetUsuariosModel",
     "RelativePath": "api/Usuarios/{id}",
     "HttpMethod": "GET",

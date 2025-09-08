@@ -85,6 +85,12 @@ namespace BackEndClientes.Controllers
 
             return CreatedAtAction("GetUsuariosModel", new { id = usuariosModel.Id }, usuariosModel);
         }
+        [HttpPost(Name ="login")]
+        public async Task<ActionResult<UsuariosModel>> Login(string email, string pwd)
+        {
+            var uid = _context.Usuarios.Where(u => u.correo == email && u.pwd == pwd).FirstOrDefault();
+            return Ok(uid);
+        }
 
         // DELETE: api/Usuarios/5
         [HttpDelete("{id}")]
